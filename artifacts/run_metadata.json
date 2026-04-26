@@ -1,0 +1,17 @@
+{
+  "original_rows": 197428.0,
+  "model_rows": 197283.0,
+  "removed_rows": 145.0,
+  "target_mean": 2852.0137366118724,
+  "target_median": 2659.0,
+  "target_std": 1082.4747384984473,
+  "target_min": 101.0,
+  "target_max": 10791.0,
+  "train_rows": 157826.0,
+  "test_rows": 39457.0,
+  "test_size": 0.2,
+  "best_model": "HistGradientBoosting",
+  "best_rmse": 859.9858312161126,
+  "baseline_rmse": 1077.7289114324421,
+  "prediction_rows": 54778.0
+}
